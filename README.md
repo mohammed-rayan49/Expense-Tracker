@@ -24,3 +24,12 @@ This is a simple website to manage daily expenses.
 ## Team
 
 Team 1 - Harmony
+
+## Data Storage
+
+All expenses are saved in the browser using Local Storage.
+Your expenses remain available even after refreshing the page.
+
+## Note
+
+This project is created for learning basic web development.
