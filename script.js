@@ -8,6 +8,11 @@ const total = document.getElementById("total");
 
 function displayExpenses() {
   expenseList.innerHTML = "";
+  if (expenses.length === 0) {
+    expenseList.innerHTML = "<li>No expenses added yet.</li>";
+    total.textContent = "₹0";
+    return;
+  }
 
   let sum = 0;
 
